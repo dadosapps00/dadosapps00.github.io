@@ -1,8 +1,26 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.dadosapps00.registros",
-    "sha256_cert_fingerprints": ["94:E1:C3:B1:D6:A7:42:0A:46:3A:D2:C9:98:FF:68:A5:F6:70:A1:06:3C:F0:25:1E:86:B7:3A:DE:30:8E:34:AD"]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.dadosapps00.registros",
+      "sha256_cert_fingerprints": [
+        "94:E1:C3:B1:D6:A7:42:0A:46:3A:D2:C9:98:FF:68:A5:F6:70:A1:06:3C:F0:25:1E:86:B7:3A:DE:30:8E:34:AD"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.dadosapps00.controless",
+      "sha256_cert_fingerprints": [
+        "1D:FD:FB:39:8A:3A:51:4A:3D:A9:52:5F:FE:D9:CF:52:8F:CF:67:42:EA:1C:11:FC:19:1C:AE:70:A5:3F:B3:FD"
+      ]
+    }
   }
-}]
+]
