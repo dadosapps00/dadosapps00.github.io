@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.dadosapps00.registros",
+    "sha256_cert_fingerprints": ["94:E1:C3:B1:D6:A7:42:0A:46:3A:D2:C9:98:FF:68:A5:F6:70:A1:06:3C:F0:25:1E:86:B7:3A:DE:30:8E:34:AD"]
+  }
+}]
